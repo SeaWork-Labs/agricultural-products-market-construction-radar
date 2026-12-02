@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农产品交易市场建设招投标商机雷达"
+display_name_en: "Agricultural Products Market Construction Radar"
+short_description: "查农贸市场与批发市场建设改造商机"
+description: "面向市场工程建设、设计与EPC总承包企业发现农产品交易市场建设采购线索；覆盖农产品批发市场与农贸市场新建改扩建、标准化与提升改造、交易大棚与摊位及配套冷库、市场检验检测与信息化结算、产地集散与仓储配送设施及监理咨询；默认查全国近30个自然日第1页，排除市场运营保洁与经营权租赁、农产品实物采购与展销活动、商业综合体与物流园区非农产品交易项目，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-products-market-construction-radar 查询农产品交易市场建设商机，并保留市场类型与建设内容、建筑面积与摊位数、标段与业务形态、金额口径、资质业绩要求及工期与开业过渡安排的核验状态。"
+examples_zh:
+  - "查全国近30天农产品批发市场和农贸市场建设项目，先看第1页。"
+  - "查山东、河南、四川农贸市场标准化改造与交易大棚工程，含监理和EPC总承包。"
+  - "分析近6个月农产品交易市场建设与提升改造项目，说明建筑面积、摊位数和预算口径。"
+examples_en:
+  - "Find nationwide wholesale and farmers market construction projects from the past 30 days, starting with page one."
+  - "Find farmers market standardisation retrofits and trading hall works in Shandong, Henan and Sichuan, including supervision and EPC."
+  - "Analyze six months of agricultural products market construction and upgrade projects, stating floor area, stall counts and budget bases."
+interface:
+  display_name: "农产品交易市场建设招投标商机雷达"
+  short_description: "查农贸市场与批发市场建设改造商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-products-market-construction-radar 查询农产品交易市场建设商机。"
